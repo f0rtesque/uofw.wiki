@@ -1,1 +1,1 @@
-Welcome to the uofw wiki!
+UPDATE: We are currently planning the wiki's structure and plan to move uOFW's redmine wiki (can be found [here](http://dev.psnpt.com/redmine/projects/uofw/wiki/Wiki)) into this new wiki. Stay tuned for any updates on this process.
