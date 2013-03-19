@@ -1,4 +1,4 @@
-**NOTE:** WE are currently experimenting with Github's wiki and thus all the available content for now is subject to changes, and deletions.
+**NOTE:** We are currently experimenting with Github's wiki and thus all the available content for now is subject to changes, and deletions.
 
 Welcome to **uOFW** - the project of reverse engineering the entire PSP kernel. 
 
