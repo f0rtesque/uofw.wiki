@@ -1,11 +1,17 @@
-# Definition
+## Definition
 s32 **sceCtrlInit**(void);
-
-# Arguments
+## Arguments
 none
-
-# Return Values
+## Return Values
 SCE_ERROR_OK
-
-# Description
+## Description
 Initialize the controller device. Bind the controller driver to the controller device.
+
+## Definition
+s32 **sceCtrlEnd**(void);
+## Arguments
+none
+## Return Values
+SCE_ERROR_OK
+## Description
+Terminate the controller device. Unbind the controller driver from the controller device.
