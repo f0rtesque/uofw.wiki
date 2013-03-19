@@ -1,1 +1,1 @@
-UPDATE: We are currently planning the wiki's structure and plan to move uOFW's redmine wiki (can be found [here](http://dev.psnpt.com/redmine/projects/uofw/wiki/Wiki)) into this new wiki. Stay tuned for any updates on this process.
+Welcome to uOFW - the project of reverse engineering the entire PSP kernel. Its purpose is to provide an entirely free and open-source PSP firmware, based on the official one, so we can fully understand how the PSP works, and so we can do whatever we want with it.
