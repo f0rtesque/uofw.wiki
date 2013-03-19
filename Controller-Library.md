@@ -5,7 +5,7 @@ s32 **sceCtrlInit**(void);
 none
 ### Return Values
 SCE_ERROR_OK
-## Description
+### Description
 Initialize the controller device. Bind the controller driver to the controller device.
 
 ## sceCtrlEnd
