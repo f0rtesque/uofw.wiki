@@ -1,1 +1,1 @@
-* [ctrl module](https://github.com/uofw/uofw/wiki/_new?wiki[name]=Controller%20Library)
+* [ctrl module](https://github.com/uofw/uofw/wiki/Controller-Library)
