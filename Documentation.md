@@ -1,1 +1,0 @@
-* [ctrl module](https://github.com/uofw/uofw/wiki/Controller-Library)
