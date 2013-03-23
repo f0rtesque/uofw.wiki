@@ -3,3 +3,18 @@
 Welcome to **uOFW** - the project of reverse engineering the entire PSP kernel. 
 
 Its purpose is to provide an entirely free and open-source PSP firmware, based on the official one, so we can fully understand how the PSP works, and so we can do whatever we want with it.
+
+Our goal is not to improve the current firmware. Instead, we aim to create a 100% vanilla firmware on which some other project could base his work on to make his own modifications.
+
+## Getting Started
+
+If you wish to contribute to the **uOFW** project, there are some steps to follow.
+Note that you don't even need to own a Playstation Portable to work with us.
+
+1. You will need to learn how to reverse a module. Read the [reverse-engineering tutorial](https://github.com/uofw/uofw/wiki/Reverse-engineering-tutorial) at least twice.
+
+2. You need to choose a module to work on. Be careful to pick a small one if it is your first reverse. See the [current modules status](https://github.com/uofw/uofw/wiki/Current-Modules-Status).
+
+3. You are ready to start reversing! Fork the repo and create your own branch so you can put all your work in it. Don't forget to commit your changes frequently. Do not hesitate to ask us on IRC: #uofw on irc.freenode.net (use [this](http://webchat.freenode.net/) if you don't have an IRC client).
+
+Happy reversing!
