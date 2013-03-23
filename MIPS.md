@@ -117,3 +117,28 @@ sw $reg1, num($reg2) <=> *(s32*)($reg2 + num) = $reg1 OR *(u32*)($reg2 + num) = 
 li $reg1, num (from: addiu $reg1, $zr, num) <=> $reg1 = num
 move $reg1, $reg2 (from: addiu $reg1, $reg2, 0 or addu $reg1, $reg2, $zr) <=> $reg1 = $reg2
 ```
+
+## Jumping
+
+First, I have to describe you the delay slot. That's it, after each jump or branch, there is a "delay" of 1 instruction: the instruction after the jump will be executed BEFORE jumping.
+
+There four three jumping instructions: j, jal, jr and jalr.
+
+ 
+j is used to jump to an address (in the PRXTool output, it'll be a label):
+```
+j loc_A
+[next instruction]
+```
+is equivalent to:
+```
+[C equivalent of the "next instruction"]
+goto loc_A
+```
+Yes, it's reversed, due to the delay slot!
+ 
+jr is the same as the j instruction, the difference being that `jr $reg1` jumps to the address stored in $reg1. It can be used to return from functions (jr $ra), or for C 'switch'es which were turned into a table of addresses (I'll explain that later).
+ 
+jal is used to jump to a function: it will jump to an address (label like sub_... or exported function), like the j instruction, the difference being that the address where it has to return (the address of the instruction after the delay slot instruction) will be stored in the $ra register, so the called function can return to the caller function by using `jr $ra`.
+ 
+There is a last instruction, jalr, which acts like jal, but jumping to the address stored in a register like jr. It's used to call a function pointer.
