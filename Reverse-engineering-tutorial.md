@@ -4,17 +4,17 @@ This tutorial intends to make you learn how to reverse engineer, in order to be 
 
 To follow this tutorial, you need to have a quite full knowledge of the C language, but not its standard library: you need to know variables, functions, structures, arrays and pointers very well. If you don't, you may mix things up. Even if you only have a basic knowledge, you can still try though, but expect headaches (and mistakes)!
 
-[[Setting up and using PRXTool|Reverse engineering tutorial/PRXTool]]
+[[Setting up and using PRXTool|PRXTool]]
 
-[[MIPS description and basic instructions|Reverse engineering tutorial/MIPS]]
+[[MIPS description and basic instructions|MIPS]]
 
-[[Functions|Reverse engineering tutorial/Functions]]
+[[Functions|Functions]]
 
-[[Logical Blocks|Reverse engineering tutorial/Logical blocks]]
+[[Logical Blocks|Logical blocks]]
 
-[[Data handling (global values, structures)|Reverse engineering tutorial/Data]]
+[[Data handling (global values, structures)|Data structures]]
 
-[[Advanced instructions|Reverse engineering tutorial/Advanced instructions]]
+[[Advanced instructions|Advanced instructions]]
 
 
 
