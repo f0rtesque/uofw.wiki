@@ -69,6 +69,8 @@ jal otherFunction
 move $a1, $v1
 ```
 
+Note that if the function returns a float value, it'll be stored in $fpr00 instead of $v0.
+
 ## Examples
 
 Now, time for exercises!
