@@ -2,11 +2,19 @@
 
 Welcome to **uOFW** - the project of reverse engineering the entire PSP kernel. 
 
+## Introduction
+
 Its purpose is to provide an entirely free and open-source PSP firmware, based on the official one, so we can fully understand how the PSP works, and so we can do whatever we want with it.
 
 Our goal is not to improve the current firmware. Instead, we aim to create a 100% vanilla firmware on which some other project could base his work on to make his own modifications.
 
 ## Getting Started
+
+### Get the documentation
+
+A doxygen documentation can be found [right here](http://uofw.github.com/uofw/). This will help you to understand the inner workings of a module, and how to use it properly.
+
+### Contributing to the project
 
 If you wish to contribute to the **uOFW** project, there are some steps to follow.
 Note that you don't even need to own a Playstation Portable to work with us.
