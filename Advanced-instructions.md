@@ -1,3 +1,5 @@
+## Instructions which can be written in C
+
 ```
 movz $reg1, $reg2, $reg3 <=> if (reg3 == 0) reg1 = reg2;
 movn $reg1, $reg2, $reg3 <=> if (reg3 != 0) reg1 = reg2;
@@ -42,3 +44,8 @@ Note it can use lwl and then lwr, or lwr and then lwl: the order doesn't matter.
 swl/swr $reg1, off($reg2)
 ```
 Exactly the same as lwl/lwr, but for storing values.
+
+```
+break 0x7
+```
+This instruction can be safely ignored, as it is automatically added by the compiler to make MIPS "crash" (or call the exception handler, whatever) when a division by zero occurs.
