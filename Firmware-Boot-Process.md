@@ -1,5 +1,6 @@
 This page describes the firmware boot process.
 
+Here is the list of all the modules loaded at boot time, in order. These are the most important modules to reverse. Please note that in most cases, the later they are loaded, the easier they can be debugged. 
 * kd/sysmem.prx
 * kd/loadcore.prx
 * kd/exceptionman.prx
