@@ -21,7 +21,7 @@ Note that you don't even need to own a Playstation Portable to work with us.
 
 1. You will need to learn how to reverse a module. Read the [reverse-engineering tutorial](https://github.com/uofw/uofw/wiki/Reverse-engineering-tutorial) at least twice.
 
-2. You need to choose a module to work on. Be careful to pick a small one if it is your first reverse. See the [current modules status](https://github.com/uofw/uofw/wiki/Current-Modules-Status).
+2. You need to choose a module (of the PSP FW 6.60) to work on. Be careful to pick a small one if it is your first reverse. See the [current modules status](https://github.com/uofw/uofw/wiki/Current-Modules-Status).
 
 3. You are ready to start reversing! Fork the repo and create your own branch so you can put all your work in it. Don't forget to commit your changes frequently. Do not hesitate to ask us on IRC: #uofw on irc.freenode.net (use [this](http://webchat.freenode.net/) if you don't have an IRC client).
 
