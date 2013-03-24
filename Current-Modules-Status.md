@@ -2,38 +2,36 @@ Here is the modules list sorted by size. This should help you to pick one to wor
 
 For a more up-to-date info on modules being worked on, see the [repo's branches](https://github.com/uofw/uofw/branches).
 
-Size is calculated by issuing "prxtool -w module.prx | wc -l".
-Last updated on 03-23-13.
+Size is calculated using approximatively the last instruction address which isn't an import.
 
 ### Confirmed working modules
 
-* syscon.prx (6649)
-* ctrl.prx (3319)
-* led.prx (1186)
-* systimer.prx (865)
+* syscon.prx (0x044C8)
+* ctrl.prx (0x021A8)
+* led.prx (0x00B24)
+* systimer.prx (0x0095C)
 
-### Running modules
+### Running modules with no issues detected, as far as the modules were tested
 
-* me_wrapper.prx (3395)
-* codec_01g.prx (1254)
+* me_wrapper.prx (0x02268)
+* codec_01g.prx (0x00C30)
 
-### Modules with known bugs
+### Running modules with issues
 
-* iofilemgr.prx (8902)
-* ge.prx (8266)
-* interruptman.prx (4409)
-* audio.prx (4303)
-* exceptionman.prx (1108)
-* usersystemlib.prx (958) - randomly crashing when using the web browser.
+* usersystemlib.prx (0x0091C) - randomly crashing when using the web browser.
+
+### Modules not working at all (crashing during boot or entirely unfunctional)
+
+* iofilemgr.prx (0x05DC4)
+* ge.prx (0x05CC8)
+* interruptman.prx (0x032B0)
+* audio.prx (0x02DDC) - freezes as soon as a sound is played
+* exceptionman.prx (0x00C1C)
 
 ### Modules being worked on
 
-* power_01g.prx (9630)
-* psheet.prx (3343)
-* memlmd_01g.prx (2955)
-* libaac.prx (1914)
-* clockgen.prx (760)
-
-### Orphan modules
-
-TODO
+* power_01g.prx (0x05EE8)
+* psheet.prx (0x023C4)
+* memlmd_01g.prx (0x01F00)
+* libaac.prx (0x01464)
+* clockgen.prx (0x006D0)
