@@ -12,7 +12,7 @@ Our goal is not to improve the current firmware. Instead, we aim to create a 100
 
 ### Get the documentation
 
-A doxygen documentation can be found [right here](http://uofw.github.com/uofw/). This will help you to understand the inner workings of a module, and how to use it properly.
+A doxygen documentation can be found [right here](http://uofw.github.com/uofw/). It is generated automatically as soon as a change is commited to the _master_ branch. This will help you to understand the inner workings of a module, and how to use it properly.
 
 ### Contributing to the project
 
