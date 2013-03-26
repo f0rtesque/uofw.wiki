@@ -30,6 +30,7 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00002DDC audio.prx - freezes as soon as a sound is played
 * 0x0000112C mcctrl.prx - does not compile, uOFW's linking system needs to be applied
 * 0x00000C1C exceptionman.prx
+* 0x00003BA4 libatrac3plus.prx - should be compiling, but untested
 
 ### Modules being worked on
 
@@ -40,12 +41,29 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x000006D0 clockgen.prx
 * 0x00011E78 sysmem.prx - some code already exists, look at src/sysmem
 
+### Important stalled modules
+
+* 0x0000B1A0 lowio.prx - some code already exists, look at src/lowio
+* 0x00001B98 init.prx - some code already exists, look at src/init
+* 0x000033FC loadexec_*g.prx - should be complete in src/loadexec, but maybe not compiling
+
 ### Stalled modules (which have been started but whom author is not willing to complete it)
 
-* 0x00001B98 init.prx - some code already exists, look at src/init
-* 0x000033FC loadexec_*g.prx - some code already exists, look at src/loadexec
 * 0x00003518 openpsid.prx - some code already exists, look at src/openpsid
-* 0x0000B1A0 lowio.prx - some code already exists, look at src/lowio
+
+### Important orphan modules (subjectively from the most important to the least important)
+
+* 0x00018688 threadman.prx
+* 0x00001C84 dmacman.prx
+* 0x00008768 modulemgr.prx
+* 0x00001B44 idstorage.prx
+* 0x00003C6C rtc.prx
+* 0x0000AE34 lfatfs.prx
+* 0x00000FA4 mediaman.prx
+* 0x00003CAC ata.prx
+* 0x0000E420 umdman.prx
+* 0x000071A8 umd9660.prx
+* 0x0000684C isofs.prx
 
 ### Orphan modules (smallest to biggest, pick the one you like and start reversing!)
 
@@ -61,7 +79,6 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00000DD4 g729.prx
 * 0x00000DE0 videocodec_260.prx
 * 0x00000E58 cert_loader.prx
-* 0x00000FA4 mediaman.prx
 * 0x0000105C vaudio.prx
 * 0x00001188 lflash_fatfmt.prx
 * 0x00001314 vshbridge_msapp.prx
@@ -72,11 +89,8 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x000017BC usbstorboot.prx
 * 0x000017D8 chnnlsv.prx
 * 0x00001ADC amctrl.prx
-* 0x00001B44 idstorage.prx
-* 0x00001C84 dmacman.prx
 * 0x00001F28 pspnet_adhoc_transfer_int.prx
 * 0x00001F7C usbstor.prx
-* 0x00001FC0 memlmd_*g.prx
 * 0x000022FC sircs.prx
 * 0x000023FC np_campaign.prx
 * 0x00002480 pspnet_wispr.prx
@@ -99,9 +113,6 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x000034C0 libdnas.prx
 * 0x00003A10 usbpspcm.prx
 * 0x00003B60 popsman.prx
-* 0x00003BA4 libatrac3plus.prx
-* 0x00003C6C rtc.prx
-* 0x00003CAC ata.prx
 * 0x00003DCC pspnet_adhoc_download.prx
 * 0x000040D0 usbdmb.prx
 * 0x000041C0 pspnet_adhoc_auth.prx
@@ -116,9 +127,7 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00005CB0 pspnet_adhocctl.prx
 * 0x000064A4 msaudio.prx
 * 0x0000683C usbstormgr.prx
-* 0x0000684C isofs.prx
 * 0x000069C0 registry.prx
-* 0x000071A8 umd9660.prx
 * 0x0000726C libmp4.prx
 * 0x0000744C pspnet_adhoc.prx
 * 0x00007460 display_*g.prx
@@ -127,7 +136,6 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00007EC4 libasfparser.prx
 * 0x00008028 mesg_led_*g.prx
 * 0x0000832C usbcam.prx
-* 0x00008768 modulemgr.prx
 * 0x0000879C utility.prx
 * 0x00008A1C pspnet_upnp.prx
 * 0x00008E8C usb.prx
@@ -136,11 +144,9 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00009CD4 mgvideo.prx
 * 0x0000A148 pspnet.prx
 * 0x0000A180 mpeg_vsh.prx
-* 0x0000AE34 lfatfs.prx
 * 0x0000B560 mgr.prx
 * 0x0000C8D8 fatms.prx
 * 0x0000E110 msstor.prx
-* 0x0000E420 umdman.prx
 * 0x0000F80C mlnbridge.prx
 * 0x0000FBA4 np_service.prx
 * 0x00010DFC pspnet_apctl.prx
@@ -148,7 +154,6 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x000176C0 libhttp.prx
 * 0x0001807C wlan.prx
 * 0x00018608 np_commerce2_store.prx
-* 0x00018688 threadman.prx
 * 0x00025268 mp4msv.prx
 * 0x00026F18 libssl.prx
 * 0x0002CC74 np_matching2.prx
