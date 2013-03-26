@@ -10,6 +10,7 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x000021A8 ctrl.prx
 * 0x00000B24 led.prx
 * 0x0000095C systimer.prx
+* 0x00000074 wlanfirm_*g.prx - not tested on PSP-1000
 
 ### Running modules with no issues detected, as far as the modules were tested
 
@@ -45,7 +46,6 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x000033FC loadexec_*g.prx - some code already exists, look at src/loadexec
 * 0x00003518 openpsid.prx - some code already exists, look at src/openpsid
 * 0x0000B1A0 lowio.prx - some code already exists, look at src/lowio
-* 0x00000074 wlanfirm_*g.prx - not up to date, missing exported firmware data
 
 ### Orphan modules (smallest to biggest, pick the one you like and start reversing!)
 
