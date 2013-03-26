@@ -37,10 +37,18 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00001F00 memlmd_*g.prx
 * 0x00001464 libaac.prx
 * 0x000006D0 clockgen.prx
+* 0x00011E78 sysmem.prx - some code already exists, look at src/sysmem
+
+### Stalled modules (which have been started but whom author is not willing to complete it)
+
+* 0x00001B98 init.prx - some code already exists, look at src/init
+* 0x000033FC loadexec_*g.prx - some code already exists, look at src/loadexec
+* 0x00003518 openpsid.prx - some code already exists, look at src/openpsid
+* 0x0000B1A0 lowio.prx - some code already exists, look at src/lowio
+* 0x00000074 wlanfirm_*g.prx - not up to date, missing exported firmware data
 
 ### Orphan modules (smallest to biggest, pick the one you like and start reversing!)
 
-* 0x00000074 wlanfirm_*g.prx
 * 0x00000524 mlnbridge_msapp.prx
 * 0x00000660 np_inst.prx
 * 0x00000674 http_storage.prx
@@ -65,7 +73,6 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x000017D8 chnnlsv.prx
 * 0x00001ADC amctrl.prx
 * 0x00001B44 idstorage.prx
-* 0x00001B98 init.prx - some code already exists, look at src/init
 * 0x00001C84 dmacman.prx
 * 0x00001F28 pspnet_adhoc_transfer_int.prx
 * 0x00001F7C usbstor.prx
@@ -89,9 +96,7 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00003184 npdrm.prx
 * 0x000031DC ifhandle.prx
 * 0x0000328C np_auth.prx
-* 0x000033FC loadexec_*g.prx - some code already exists, look at src/loadexed
 * 0x000034C0 libdnas.prx
-* 0x00003518 openpsid.prx - some code already exists, look at src/openpsid
 * 0x00003A10 usbpspcm.prx
 * 0x00003B60 popsman.prx
 * 0x00003BA4 libatrac3plus.prx
@@ -132,7 +137,6 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x0000A148 pspnet.prx
 * 0x0000A180 mpeg_vsh.prx
 * 0x0000AE34 lfatfs.prx
-* 0x0000B1A0 lowio.prx - some code already exists, look at src/lowio
 * 0x0000B560 mgr.prx
 * 0x0000C8D8 fatms.prx
 * 0x0000E110 msstor.prx
@@ -140,7 +144,6 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x0000F80C mlnbridge.prx
 * 0x0000FBA4 np_service.prx
 * 0x00010DFC pspnet_apctl.prx
-* 0x00011E78 sysmem.prx - some code already exists, look at src/sysmem
 * 0x00015400 np_commerce2_regcam.prx
 * 0x000176C0 libhttp.prx
 * 0x0001807C wlan.prx
