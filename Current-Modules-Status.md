@@ -23,7 +23,7 @@ Size is calculated using approximatively the last instruction address which isn'
 
 ### Modules not working at all (crashing during boot or entirely unfunctional)
 
-* 0x00007720 loadcore.prx - hasn't been tested yet due to a uOFW loader's problem
+* 0x00007720 loadcore.prx - crashes at boot
 * 0x00005DC4 iofilemgr.prx
 * 0x00005CC8 ge.prx
 * 0x000032B0 interruptman.prx
