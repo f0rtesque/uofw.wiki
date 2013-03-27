@@ -30,7 +30,7 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00002DDC audio.prx - freezes as soon as a sound is played
 * 0x0000112C mcctrl.prx - does not compile, uOFW's linking system needs to be applied
 * 0x00000C1C exceptionman.prx
-* 0x00003BA4 libatrac3plus.prx - should be compiling, but untested
+* 0x00003BA4 libatrac3plus.prx - no boot sound, some games run without background music
 
 ### Modules being worked on
 
