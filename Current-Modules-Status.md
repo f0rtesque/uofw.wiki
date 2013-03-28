@@ -19,6 +19,7 @@ Size is calculated using approximatively the last instruction address which isn'
 
 ### Running modules with issues
 
+* 0x00003BA4 libatrac3plus.prx - no boot sound, some games run without background music
 * 0x0000091C usersystemlib.prx - randomly crashing when using the web browser.
 
 ### Modules not working at all (crashing during boot or entirely unfunctional)
@@ -28,16 +29,15 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00005CC8 ge.prx
 * 0x000032B0 interruptman.prx
 * 0x00002DDC audio.prx - freezes as soon as a sound is played
+* 0x00001464 libaac.prx - no crash, but no sound
 * 0x0000112C mcctrl.prx - does not compile, uOFW's linking system needs to be applied
 * 0x00000C1C exceptionman.prx
-* 0x00003BA4 libatrac3plus.prx - no boot sound, some games run without background music
 
 ### Modules being worked on
 
 * 0x00005EE8 power_*g.prx
 * 0x000023C4 psheet.prx
 * 0x00001F00 memlmd_*g.prx
-* 0x00001464 libaac.prx
 * 0x000006D0 clockgen.prx
 * 0x00011E78 sysmem.prx - some code already exists, look at src/sysmem
 
