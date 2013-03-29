@@ -29,7 +29,7 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00005CC8 ge.prx
 * 0x000032B0 interruptman.prx
 * 0x00002DDC audio.prx - freezes as soon as a sound is played
-* 0x00001464 libaac.prx - no crash, but no sound
+* 0x00001464 libaac.prx - cannot be started because the module needs to be encrypted
 * 0x0000112C mcctrl.prx - does not compile, uOFW's linking system needs to be applied
 * 0x00000C1C exceptionman.prx
 
