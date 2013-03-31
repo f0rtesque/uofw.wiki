@@ -10,6 +10,7 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x000021A8 ctrl.prx
 * 0x00000B24 led.prx
 * 0x0000095C systimer.prx
+* 0x000006D0 clockgen.prx
 * 0x00000074 wlanfirm_*g.prx - not tested on PSP-1000
 
 ### Running modules with no issues detected, as far as the modules were tested
@@ -38,7 +39,6 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00005EE8 power_*g.prx
 * 0x000023C4 psheet.prx
 * 0x00001F00 memlmd_*g.prx
-* 0x000006D0 clockgen.prx
 * 0x00011E78 sysmem.prx - some code already exists, look at src/sysmem
 
 ### Important stalled modules
