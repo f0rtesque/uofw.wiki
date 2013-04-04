@@ -36,6 +36,7 @@ Size is calculated using approximatively the last instruction address which isn'
 
 ### Modules being worked on
 
+* 0x00001B98 init.prx - some code already exists, look at src/init
 * 0x00005EE8 power_*g.prx
 * 0x000023C4 psheet.prx
 * 0x00001F00 memlmd_*g.prx
@@ -44,7 +45,6 @@ Size is calculated using approximatively the last instruction address which isn'
 ### Important stalled modules
 
 * 0x0000B1A0 lowio.prx - some code already exists, look at src/lowio
-* 0x00001B98 init.prx - some code already exists, look at src/init
 * 0x000033FC loadexec_*g.prx - should be complete in src/loadexec, but maybe not compiling
 
 ### Stalled modules (which have been started but whom author is not willing to complete it)
