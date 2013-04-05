@@ -1,6 +1,7 @@
 Here is the modules list sorted by size. This should help you to pick one to work on it, or to see the project's status.
 
-For a more up-to-date info on modules being worked on, see the [repo's branches](https://github.com/uofw/uofw/branches).
+For a more up-to-date info on modules being worked on, see the [repo's branches](https://github.com/uofw/uofw/branches).  
+The boot order list of these modules can be found [here](https://github.com/uofw/uofw/wiki/Firmware-Boot-Process).
 
 Size is calculated using approximatively the last instruction address which isn't an import.
 
