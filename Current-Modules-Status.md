@@ -18,6 +18,7 @@ Size is calculated using approximatively the last instruction address which isn'
 
 * 0x00002268 me_wrapper.prx
 * 0x00000C30 codec_*g.prx
+* 0x000033FC loadexec_*g.prx
 
 ### Running modules with issues
 
@@ -45,7 +46,6 @@ Size is calculated using approximatively the last instruction address which isn'
 ### Important stalled modules
 
 * 0x0000B1A0 lowio.prx - some code already exists, look at src/lowio
-* 0x000033FC loadexec_*g.prx - should be complete in src/loadexec, but maybe not compiling
 * 0x00005EE8 power_*g.prx - some code already exists, look at src/power (power branch)
 
 ### Stalled modules (which have been started but whom author is not willing to complete it)
