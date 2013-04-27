@@ -9,6 +9,7 @@ Size is calculated using approximatively the last instruction address which isn'
 
 * 0x000044C8 syscon.prx
 * 0x000021A8 ctrl.prx
+* 0x00001B98 init.prx
 * 0x00000B24 led.prx
 * 0x0000095C systimer.prx
 * 0x000006D0 clockgen.prx
@@ -38,7 +39,6 @@ Size is calculated using approximatively the last instruction address which isn'
 
 ### Modules being worked on
 
-* 0x00001B98 init.prx - some code already exists, look at src/init
 * 0x000023C4 psheet.prx
 * 0x00001F00 memlmd_*g.prx
 * 0x00011E78 sysmem.prx - some code already exists, look at src/sysmem
