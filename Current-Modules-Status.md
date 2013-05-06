@@ -5,13 +5,16 @@ The boot order list of these modules can be found [here](https://github.com/uofw
 
 Size is calculated using approximatively the last instruction address which isn't an import.
 
+### Broken by Felix
+
+* 0x0000095C systimer.prx
+
 ### Confirmed working modules
 
 * 0x000044C8 syscon.prx
 * 0x000021A8 ctrl.prx
 * 0x00001B98 init.prx
 * 0x00000B24 led.prx
-* 0x0000095C systimer.prx
 * 0x000006D0 clockgen.prx
 * 0x00000074 wlanfirm_*g.prx - not tested on PSP-1000
 
