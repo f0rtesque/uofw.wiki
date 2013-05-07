@@ -5,7 +5,7 @@ The boot order list of these modules can be found [here](https://github.com/uofw
 
 Size is calculated using approximatively the last instruction address which isn't an import.
 
-### Broken by Felix
+### Broken by Felix :P
 
 * 0x0000095C systimer.prx
 
