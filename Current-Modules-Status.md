@@ -42,9 +42,9 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00000C1C exceptionman.prx
 
 ### Modules being worked on
-
-* 0x000023C4 psheet.prx
+* 0x00000FA4 mediaman.prx
 * 0x00001F00 memlmd_*g.prx
+* 0x000023C4 psheet.prx
 * 0x00011E78 sysmem.prx - some code already exists, look at src/sysmem
 
 ### Important stalled modules
@@ -64,7 +64,6 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00001B44 idstorage.prx
 * 0x00003C6C rtc.prx
 * 0x0000AE34 lfatfs.prx
-* 0x00000FA4 mediaman.prx
 * 0x00003CAC ata.prx
 * 0x0000E420 umdman.prx
 * 0x000071A8 umd9660.prx
