@@ -33,8 +33,8 @@ Size is calculated using approximatively the last instruction address which isn'
 
 ### Modules not working at all (crashing during boot or entirely unfunctional)
 
-* 0x00011E78 sysmem.prx - some code already exists, look at src/sysmem -- crashes during boot
-* 0x00007720 loadcore.prx - crashes at boot, probably due to the Pro-CFW patches made to it
+* 0x00011E78 sysmem.prx - crashes during boot
+* 0x00007720 loadcore.prx - crashes at boot
 * 0x00005DC4 iofilemgr.prx
 * 0x00005CC8 ge.prx
 * 0x000032B0 interruptman.prx
