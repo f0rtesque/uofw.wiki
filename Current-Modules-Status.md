@@ -15,6 +15,7 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x000044C8 syscon.prx
 * 0x000021A8 ctrl.prx
 * 0x00001B98 init.prx
+* 0x00000FA4 mediaman.prx
 * 0x00000B24 led.prx
 * 0x000006D0 clockgen.prx
 * 0x00000074 wlanfirm_*g.prx - not tested on PSP-1000
@@ -32,6 +33,7 @@ Size is calculated using approximatively the last instruction address which isn'
 
 ### Modules not working at all (crashing during boot or entirely unfunctional)
 
+* 0x00011E78 sysmem.prx - some code already exists, look at src/sysmem -- crashes during boot
 * 0x00007720 loadcore.prx - crashes at boot, probably due to the Pro-CFW patches made to it
 * 0x00005DC4 iofilemgr.prx
 * 0x00005CC8 ge.prx
@@ -42,10 +44,7 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00000C1C exceptionman.prx
 
 ### Modules being worked on
-* 0x00000FA4 mediaman.prx
-* 0x00001F00 memlmd_*g.prx
-* 0x000023C4 psheet.prx
-* 0x00011E78 sysmem.prx - some code already exists, look at src/sysmem
+* NONE 
 
 ### Important stalled modules
 
@@ -55,6 +54,8 @@ Size is calculated using approximatively the last instruction address which isn'
 ### Stalled modules (which have been started but whom author is not willing to complete it)
 
 * 0x00003518 openpsid.prx - some code already exists, look at src/openpsid
+* 0x000023C4 psheet.prx
+* 0x00001F00 memlmd_*g.prx
 
 ### Important orphan modules (subjectively from the most important to the least important)
 
