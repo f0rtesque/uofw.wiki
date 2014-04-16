@@ -44,7 +44,8 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00000C1C exceptionman.prx
 
 ### Modules being worked on
-* NONE 
+* 0x00008768 modulemgr (Felix, noname120)
+* 0x00001B44 idstorage.prx (GeeckoDev)
 
 ### Important stalled modules
 
@@ -61,8 +62,6 @@ Size is calculated using approximatively the last instruction address which isn'
 
 * 0x00018688 threadman.prx
 * 0x00001C84 dmacman.prx
-* 0x00008768 modulemgr.prx
-* 0x00001B44 idstorage.prx
 * 0x00003C6C rtc.prx
 * 0x0000AE34 lfatfs.prx
 * 0x00003CAC ata.prx
