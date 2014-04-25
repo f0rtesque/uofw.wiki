@@ -5,11 +5,6 @@ The boot order list of these modules can be found [here](https://github.com/uofw
 
 Size is calculated using approximatively the last instruction address which isn't an import.
 
-### Broken by Felix :P 
-    (Pssst, don't let them now that, wahhhhh)
-
-* 0x0000095C systimer.prx
-
 ### Confirmed working modules
 
 * 0x000044C8 syscon.prx
@@ -29,6 +24,7 @@ Size is calculated using approximatively the last instruction address which isn'
 ### Running modules with issues
 
 * 0x00003BA4 libatrac3plus.prx - no boot sound, some games run without background music
+* 0x0000095C systimer.prx - broken with latest changes, but used to work
 * 0x0000091C usersystemlib.prx - randomly crashing when using the web browser.
 
 ### Modules not working at all (crashing during boot or entirely unfunctional)
@@ -46,6 +42,7 @@ Size is calculated using approximatively the last instruction address which isn'
 ### Modules being worked on
 * 0x00008768 modulemgr (Felix, noname120)
 * 0x00001B44 idstorage.prx (GeeckoDev)
+* 0x00000524 mlnbridge_msapp.prx (xerpi)
 
 ### Important stalled modules
 
@@ -71,7 +68,6 @@ Size is calculated using approximatively the last instruction address which isn'
 
 ### Orphan modules (smallest to biggest, pick the one you like and start reversing!)
 
-* 0x00000524 mlnbridge_msapp.prx
 * 0x00000660 np_inst.prx
 * 0x00000674 http_storage.prx
 * 0x00000760 libparse_http.prx
