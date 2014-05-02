@@ -10,7 +10,8 @@ Our goal is not to improve the current firmware. Instead, we aim to create a 100
 
 ### Get the documentation
 
-A doxygen documentation can be found [right here](http://uofw.github.com/uofw/). It is generated automatically within an hour after a change was committed to the _master_ branch. This will help you to understand the inner workings of a module, and how to use it properly.
+A doxygen documentation can be found [right here](http://uofw.github.com/uofw/). <s> It is generated automatically within an hour after a change was committed to the _master_ branch.</s>
+This will help you to understand the inner workings of a module, and how to use it properly.
 
 A general documentation about the PSP system, its hardware components and its system software can be 
 found [here](https://github.com/uofw/upspd).
