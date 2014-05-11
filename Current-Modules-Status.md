@@ -43,6 +43,7 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00008768 modulemgr (Felix, noname120)
 * 0x00001B44 idstorage.prx (libcg)
 * 0x00000524 mlnbridge_msapp.prx (xerpi)
+* 0x00001C84 dmacman.prx (Kern--)
 
 ### Important stalled modules
 
@@ -58,7 +59,6 @@ Size is calculated using approximatively the last instruction address which isn'
 ### Important orphan modules (subjectively from the most important to the least important)
 
 * 0x00018688 threadman.prx
-* 0x00001C84 dmacman.prx
 * 0x00003C6C rtc.prx
 * 0x0000AE34 lfatfs.prx
 * 0x00003CAC ata.prx
