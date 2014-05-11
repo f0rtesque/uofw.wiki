@@ -2,7 +2,7 @@
 
 You will need the latest prxtool version.
 
-Either compile it from https://github.com/pspdev/prxtool/ or get a precompiled binary [[here (TODO)]].
+Either compile it from https://github.com/pspdev/prxtool/ or get a precompiled binary [here (Windows)](http://www.mirari.fr/Hi6Q).
 
 
 You will also need the latest 6.60 PSP firmware: http://du01.psp.update.playstation.org/update/psp/image/us/2011_0810_2ca64d59dcf48f45fb99b400a586b395/EBOOT.PBP
