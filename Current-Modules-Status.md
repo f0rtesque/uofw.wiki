@@ -41,7 +41,7 @@ Size is calculated using approximatively the last instruction address which isn'
 
 ### Modules being worked on
 * 0x00008768 modulemgr (Felix, noname120)
-* 0x00001B44 idstorage.prx (GeeckoDev)
+* 0x00001B44 idstorage.prx (libcg)
 * 0x00000524 mlnbridge_msapp.prx (xerpi)
 
 ### Important stalled modules
