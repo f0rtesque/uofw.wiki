@@ -26,6 +26,7 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00003BA4 libatrac3plus.prx - no boot sound, some games run without background music
 * 0x0000095C systimer.prx - broken with latest changes, but used to work
 * 0x0000091C usersystemlib.prx - randomly crashing when using the web browser.
+* 0x00000C1C exceptionman.prx - VSH seems to work, crashes when running game (module does not even load — maybe an issue before reboot)
 
 ### Modules not working at all (crashing during boot or entirely unfunctional)
 
@@ -37,7 +38,6 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00002DDC audio.prx - freezes as soon as a sound is played
 * 0x00001464 libaac.prx - cannot be started because the module needs to be encrypted
 * 0x0000112C mcctrl.prx - does not compile, uOFW's linking system needs to be applied
-* 0x00000C1C exceptionman.prx
 
 ### Modules being worked on
 * 0x00008768 modulemgr (Felix, noname120)
