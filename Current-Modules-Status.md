@@ -26,14 +26,17 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00003BA4 libatrac3plus.prx - no boot sound, some games run without background music
 * 0x0000095C systimer.prx - broken with latest changes, but used to work
 * 0x0000091C usersystemlib.prx - randomly crashing when using the web browser.
+
+### Modules with a very limited usage
+
 * 0x00000C1C exceptionman.prx - VSH seems to work, crashes when running game (module does not even load — maybe an issue before reboot)
+* 0x00005CC8 ge.prx - stops display after half the boot video has been played (freezes at this screen), VSH works (with no display) if sceWaitEventFlag() is disabled
+* 0x00005DC4 iofilemgr.prx - boots, then stays at the VSH "wave background" with no menus displayed
 
 ### Modules not working at all (crashing during boot or entirely unfunctional)
 
 * 0x00011E78 sysmem.prx - crashes during boot
 * 0x00007720 loadcore.prx - crashes at boot
-* 0x00005DC4 iofilemgr.prx
-* 0x00005CC8 ge.prx
 * 0x000032B0 interruptman.prx
 * 0x00002DDC audio.prx - freezes as soon as a sound is played
 * 0x00001464 libaac.prx - cannot be started because the module needs to be encrypted
