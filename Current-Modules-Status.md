@@ -10,6 +10,7 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x000044C8 syscon.prx
 * 0x000021A8 ctrl.prx
 * 0x00001B98 init.prx
+* 0x000017D8 chnnlsv.prx
 * 0x00000FA4 mediaman.prx
 * 0x00000B24 led.prx
 * 0x000006D0 clockgen.prx
@@ -90,7 +91,6 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00001598 usbmic.prx
 * 0x0000162C iofilemgr_dnas.prx
 * 0x000017BC usbstorboot.prx
-* 0x000017D8 chnnlsv.prx
 * 0x00001ADC amctrl.prx
 * 0x00001F28 pspnet_adhoc_transfer_int.prx
 * 0x00001F7C usbstor.prx
