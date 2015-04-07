@@ -28,7 +28,7 @@ That's quite simple; however, you will have to use a command line:
 
 ## Reading the PRXTool output
 
-Now you should have a prxtool output file, looking like assembly. Great! But what know?
+Now you should have a prxtool output file, looking like assembly. Great! But what now?
  
 
 Let's see. If you look carefully at your file, you'll see two or three "Sections": .text, containing the module text, which is the executed machine code; .rodata, containing read-only data; .data, containing data which may be modified during the program execution.
