@@ -8,6 +8,10 @@ Our goal is not to improve the current firmware. Instead, we aim to create a 100
 
 ## Getting Started
 
+### Prerequisites
+
+As the PSP uses a MIPS processor, we reverse engineer code compiled into the MIPS Assembly Language. Check out [this page](https://github.com/uofw/uofw/wiki/MIPS) for useful information about MIPS.
+
 ### Get the documentation
 
 A doxygen documentation can be found [right here](http://uofw.github.com/uofw/). It is generated automatically after a change was committed to the _master_ branch.
