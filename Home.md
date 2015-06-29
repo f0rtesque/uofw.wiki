@@ -27,7 +27,7 @@ Note that you don't even need to own a Playstation Portable to work with us.
 
 1. First, you will need to learn how to reverse engineer a module. Read the [Reverse Engineering Tutorial](//github.com/uofw/uofw/wiki/Reverse-Engineering-Tutorial) at least twice.
 
-2. Next, choose a module from the [Current Modules Status](//github.com/uofw/uofw/wiki/Current-Modules-Status) page. Pick a small module if it is your first reverse.
+2. Next, choose a module (firmware 6.60) from the [Current Modules Status](//github.com/uofw/uofw/wiki/Current-Modules-Status) page. Pick a small module if it is your first reverse.
 
 3. Fork this repo and create a topic branch to put your work in. If you need help, come to ask us @ irc.freenode.net#uofw.
 
