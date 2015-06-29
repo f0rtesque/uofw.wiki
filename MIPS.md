@@ -1,5 +1,13 @@
 ## MIPS description
 
+### MIPS Documentations & Toold
+
+* [MIPS32 Architecture](http://www.imgtec.com/mips/mips32-architecture.asp) (official documentation)
+* [Instruction Set Reference](http://math-atlas.sourceforge.net/devel/assembly/mips-iv.pdf)
+* [MIPS Assembler and Runtime Simulator](http://courses.missouristate.edu/kenvollmar/mars/)
+
+### MIPS in a nutshell
+
 The processor is the central part of all the computer: it reads instructions from chips first, and then, it uses its hardware interface to start all peripherals and then, the OS and applications. MIPS describes a set of instructions and registers (some kind of "processor specifications" that all the processors of the same architecture follow).
 
 Each instruction describes something to do; the instruction set is specific to MIPS.
