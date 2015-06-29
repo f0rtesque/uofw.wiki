@@ -29,6 +29,6 @@ Note that you don't even need to own a Playstation Portable to work with us.
 
 2. Next, choose a module (firmware 6.60) from the [Current Modules Status](//github.com/uofw/uofw/wiki/Current-Modules-Status) page. Pick a small module if it is your first reverse.
 
-3. Fork this repo and create a topic branch to put your work in. If you need help, come to ask us @ irc.freenode.net#uofw.
+3. Fork this repo and create a topic branch to put your work in. Send us a pull request once your module is finished. If you need help, come to ask us @ irc.freenode.net#uofw.
 
 Happy reversing!
