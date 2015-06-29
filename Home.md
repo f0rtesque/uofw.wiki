@@ -10,7 +10,7 @@ Our goal is not to improve the current firmware. Instead, we aim to create a 100
 
 ### Prerequisites
 
-As the PSP uses a MIPS processor, we reverse engineer code compiled into the MIPS Assembly Language. Check out [this page](https://github.com/uofw/uofw/wiki/MIPS) for useful information about MIPS.
+As the PSP uses a MIPS processor, we reverse engineer code compiled into the MIPS Assembly Language. Check out our [MIPS page](https://github.com/uofw/uofw/wiki/MIPS) for information about MIPS.
 
 ### Get the documentation
 
