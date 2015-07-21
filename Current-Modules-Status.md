@@ -48,6 +48,8 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00001C84 dmacman.prx (Kern--)
 * 0x00001B44 idstorage.prx (libcg)
 * 0x00000524 mlnbridge_msapp.prx (xerpi)
+* 0x00000660 np_inst.prx (Joel16, Omega2058)
+* 0x00000674 http_storage.prx (Joel16, Omega2058)
 
 ### Important stalled modules
 
@@ -72,8 +74,6 @@ Size is calculated using approximatively the last instruction address which isn'
 
 ### Orphan modules (smallest to biggest, pick the one you like and start reversing!)
 
-* 0x00000660 np_inst.prx
-* 0x00000674 http_storage.prx
 * 0x00000760 libparse_http.prx
 * 0x00000808 chkreg.prx
 * 0x000008A4 usbacc.prx
