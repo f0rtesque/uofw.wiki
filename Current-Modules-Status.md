@@ -48,8 +48,7 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00001C84 dmacman.prx (Kern--)
 * 0x00001B44 idstorage.prx (libcg)
 * 0x00000524 mlnbridge_msapp.prx (xerpi)
-* 0x00000660 np_inst.prx (Joel16, Omega2058)
-* 0x00000674 http_storage.prx (Joel16, Omega2058)
+* 0x00003C6C rtc.prx (Omega2058, Joel16)
 
 ### Important stalled modules
 
@@ -65,7 +64,6 @@ Size is calculated using approximatively the last instruction address which isn'
 ### Important orphan modules (subjectively from the most important to the least important)
 
 * 0x00018688 threadman.prx
-* 0x00003C6C rtc.prx
 * 0x0000AE34 lfatfs.prx
 * 0x00003CAC ata.prx
 * 0x0000E420 umdman.prx
@@ -77,7 +75,6 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00000760 libparse_http.prx
 * 0x00000808 chkreg.prx
 * 0x000008A4 usbacc.prx
-* 0x00000A28 np_core.prx
 * 0x00000B1C audiocodec_260.prx
 * 0x00000D70 pspnet_adhoc_discover.prx
 * 0x00000DD4 g729.prx
