@@ -8,7 +8,6 @@ Size is calculated using approximatively the last instruction address which isn'
 ### Confirmed working modules
 
 * 0x000044C8 syscon.prx
-* 0x000021A8 ctrl.prx
 * 0x00001B98 init.prx
 * 0x000017D8 chnnlsv.prx
 * 0x00000FA4 mediaman.prx
@@ -21,11 +20,12 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00002268 me_wrapper.prx
 * 0x00000C30 codec_*g.prx
 * 0x000033FC loadexec_*g.prx
+* 0x0000095C systimer.prx - works on PSP-100X
 
 ### Running modules with issues
 
+* 0x000021A8 ctrl.prx - Dualshock 3 Input not being read
 * 0x00003BA4 libatrac3plus.prx - no boot sound, some games run without background music
-* 0x0000095C systimer.prx - broken with latest changes, but used to work
 * 0x0000091C usersystemlib.prx - randomly crashing when using the web browser.
 
 ### Modules with a very limited usage
