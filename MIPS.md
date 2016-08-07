@@ -2,7 +2,7 @@
 
 ### MIPS Documentations & Learning Tools
 
-* [MIPS32 Architecture](http://www.imgtec.com/mips/mips32-architecture.asp) (official documentation)
+* [MIPS32 Architecture](https://imgtec.com/documentation/) (official documentation)
 * [Instruction Set Reference](http://math-atlas.sourceforge.net/devel/assembly/mips-iv.pdf)
 * [MIPS Assembler and Runtime Simulator](http://courses.missouristate.edu/kenvollmar/mars/)
 
