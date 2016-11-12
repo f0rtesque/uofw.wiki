@@ -37,6 +37,7 @@ Size is calculated using approximatively the last instruction address which isn'
 ### Modules not working at all (crashing during boot or entirely unfunctional)
 
 * 0x00011E78 sysmem.prx - not working with the installer (maybe due to relocations)
+* 0x00008768 modulemgr - crash, not sure where (Felix, noname120)
 * 0x00007720 loadcore.prx - crashes at boot
 * 0x000032B0 interruptman.prx
 * 0x00002DDC audio.prx - freezes as soon as a sound is played
@@ -44,7 +45,6 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x0000112C mcctrl.prx - does not compile, uOFW's linking system needs to be applied
 
 ### Modules being worked on
-* 0x00008768 modulemgr (Felix, noname120)
 * 0x00001C84 dmacman.prx (Kern--)
 * 0x00001B44 idstorage.prx (libcg)
 * 0x00000524 mlnbridge_msapp.prx (xerpi)
