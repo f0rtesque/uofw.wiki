@@ -37,29 +37,26 @@ Size is calculated using approximatively the last instruction address which isn'
 ### Modules not working at all (crashing during boot or entirely unfunctional)
 
 * 0x00011E78 sysmem.prx - not working with the installer (maybe due to relocations)
-* 0x00008768 modulemgr - crash, not sure where (Felix, noname120)
+* 0x00008768 modulemgr - crashes at boot
 * 0x00007720 loadcore.prx - crashes at boot
 * 0x000032B0 interruptman.prx
 * 0x00002DDC audio.prx - freezes as soon as a sound is played
 * 0x00001464 libaac.prx - cannot be started because the module needs to be encrypted
 * 0x0000112C mcctrl.prx - does not compile, uOFW's linking system needs to be applied
 
-### Modules being worked on
-* 0x00001C84 dmacman.prx (Kern--)
-* 0x00001B44 idstorage.prx (libcg)
-* 0x00000524 mlnbridge_msapp.prx (xerpi)
-* 0x00003C6C rtc.prx (Omega2058, Joel16)
-
-### Important stalled modules
-
+### Important stalled modules (feel free to continue them)
+* 0x00001C84 dmacman.prx - see dmacman branch for existing code
 * 0x0000B1A0 lowio.prx - some code already exists, look at src/lowio
+* 0x00001B44 idstorage.prx - see idstorage branch for existing code
 * 0x00005EE8 power_*g.prx - some code already exists, look at src/power (power branch)
+* 0x00003C6C rtc.prx - see rtc branch for existing code
 
-### Stalled modules (which have been started but whom author is not willing to complete it)
+### Stalled modules (feel free to continue them)
 
 * 0x00003518 openpsid.prx - some code already exists, look at src/openpsid
-* 0x000023C4 psheet.prx
-* 0x00001F00 memlmd_*g.prx
+* 0x000023C4 psheet.prx - see psheet branch for existing code
+* 0x00001F00 memlmd_*g.prx - see memlmd branch for existing code
+* 0x00000524 mlnbridge_msapp.prx - see mlnbridge_msapp branch for existing code
 
 ### Important orphan modules (subjectively from the most important to the least important)
 
