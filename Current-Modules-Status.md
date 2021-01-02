@@ -44,6 +44,9 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00001464 libaac.prx - cannot be started because the module needs to be encrypted
 * 0x0000112C mcctrl.prx - does not compile, uOFW's linking system needs to be applied
 
+### Modules being worked on
+None
+
 ### Important stalled modules (feel free to continue them)
 * 0x00001C84 dmacman.prx - see dmacman branch for existing code
 * 0x0000B1A0 lowio.prx - some code already exists, look at src/lowio
