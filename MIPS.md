@@ -1,9 +1,15 @@
 ## MIPS description
 
-### MIPS Documentations & Learning Tools
+### MIPS Documentation
+* [Introduction to the MIPS32®Architecture](https://github.com/uofw/upspd/blob/gh-pages/docs/MIPS/MIPS32-ItA.pdf)
+* [The MIPS32® Instruction Set](https://github.com/uofw/upspd/blob/gh-pages/docs/MIPS/MIPS32-IS.pdf)
+* [The MIPS32® Privileged Resource Architecture](https://github.com/uofw/upspd/blob/gh-pages/docs/MIPS/MIPS32-PRA.pdf)
+* [MIPS32® Instruction Set Quick Reference](https://github.com/uofw/upspd/blob/gh-pages/docs/MIPS/MIPS32-IS-QR.pdf)
 
-* [MIPS32 Architecture](https://imgtec.com/documentation/) (official documentation)
-* [Instruction Set Reference](http://math-atlas.sourceforge.net/devel/assembly/mips-iv.pdf)
+#### PSP MIPS R400 Microprocessor
+* [MIPS R4000 Microprocessor User's Manual](https://github.com/uofw/upspd/blob/gh-pages/docs/MIPS/R4000-UM.pdf)
+
+### MIPS Learning Tools
 * [MIPS Assembler and Runtime Simulator](http://courses.missouristate.edu/kenvollmar/mars/)
 
 ### MIPS in a nutshell
