@@ -6,7 +6,7 @@
 * [The MIPS32® Privileged Resource Architecture](https://github.com/uofw/upspd/blob/gh-pages/docs/MIPS/MIPS32-PRA.pdf)
 * [MIPS32® Instruction Set Quick Reference](https://github.com/uofw/upspd/blob/gh-pages/docs/MIPS/MIPS32-IS-QR.pdf)
 
-#### PSP MIPS R400 Microprocessor
+#### PSP MIPS R4000 Microprocessor
 * [MIPS R4000 Microprocessor User's Manual](https://github.com/uofw/upspd/blob/gh-pages/docs/MIPS/R4000-UM.pdf)
 
 ### MIPS Learning Tools
