@@ -32,3 +32,11 @@ Note that you don't even need to own a Playstation Portable to work with us.
 3. Fork this repo and create a topic branch to put your work in. Send us a pull request once your module is finished. If you need help, come to ask us @ irc.freenode.net#uofw.
 
 Happy reversing!
+
+### Generating stub libraries
+
+The PSP linking process is a bit particular, and when you build module A requiring functions from the library SuperLibB of module B (if it's missing the `libSuperLibB.a` in `lib/`) you need to:
+* make an exports.exp file for the module B (the `prxtool` tool with the `-p` flag can generate it automatically for you from an existing module from the official firmware) and place it in `src/<module B>`
+* make a static library out of it, which contains the stubs, using `cd src/<module B> && make -f ../../lib/build.mak exp`
+* move the static library/ies (there can be several libraries for one module!), ie the `.a` files (in our example `libSuperLibB.a`), to the `lib/` directory at the root of the project
+* then, in module A, add `LIBS = -lSuperLibB`, and you're good to go!
