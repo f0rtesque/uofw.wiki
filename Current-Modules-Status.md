@@ -24,7 +24,7 @@ Size is calculated using approximatively the last instruction address which isn'
 
 ### Running modules with issues
 
-* 0x000021A8 ctrl.prx - Dualshock 3 Input not being read
+* 0x000021A8 ctrl.prx - Dualshock 3 Input not being read -> This needs to be tested again since fixes have been made
 * 0x00003BA4 libatrac3plus.prx - no boot sound, some games run without background music
 * 0x0000091C usersystemlib.prx - randomly crashing when using the web browser.
 
