@@ -46,10 +46,10 @@ Size is calculated using approximatively the last instruction address which isn'
 
 ### Modules being worked on
 * 0x00005EE8 power_*g.prx
+* 0x0000B1A0 lowio.prx
 
 ### Important stalled modules (feel free to continue them)
 * 0x00001C84 dmacman.prx - see dmacman branch for existing code
-* 0x0000B1A0 lowio.prx - some code already exists, look at src/lowio
 * 0x00001B44 idstorage.prx - see idstorage branch for existing code
 * 0x00003C6C rtc.prx - see rtc branch for existing code
 
