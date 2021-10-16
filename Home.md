@@ -14,7 +14,7 @@ As the PSP uses a MIPS processor, we reverse engineer code compiled into the MIP
 
 ### Get the documentation
 
-A doxygen documentation can be found [right here](http://uofw.github.com/uofw/). It is generated automatically after a change was committed to the _master_ branch.
+A doxygen documentation can be found [right here](https://uofw.github.io/uofw/). It is generated automatically after a change was committed to the _master_ branch.
 The documentation is intended for developers using the PSP SCE API.
 
 A general documentation about the PSP system, its hardware components and its system software can be 
