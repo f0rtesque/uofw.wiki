@@ -21,6 +21,7 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00000C30 codec_*g.prx
 * 0x000033FC loadexec_*g.prx
 * 0x0000095C systimer.prx - works on PSP-100X
+* 0x00005CC8 ge.prx
 
 ### Running modules with issues
 
@@ -31,7 +32,6 @@ Size is calculated using approximatively the last instruction address which isn'
 ### Modules with a very limited usage
 
 * 0x00000C1C exceptionman.prx - VSH seems to work, crashes when running game (module does not even load — maybe an issue before reboot)
-* 0x00005CC8 ge.prx - stops display after half the boot video has been played (freezes at this screen), VSH works (with no display) if sceWaitEventFlag() is disabled
 * 0x00005DC4 iofilemgr.prx - boots, then stays at the VSH "wave background" with no menus displayed
 
 ### Modules not working at all (crashing during boot or entirely unfunctional)
