@@ -38,21 +38,28 @@ Size is calculated using approximatively the last instruction address which isn'
 
 | Module | Size | Status |
 | ------ | ---- | ------ |
+| avcodec.prx | 0x042D8 | See src/kd/avcodec for existing code |
 | chkreg.prx | 0x00808 | See https://github.com/uofw/uofw/pull/91
 | dmacman.prx | 0x01C84 | See src/kd/dmacman for existing code |
+| http_storage.prx | 0x0674 | See src/kd/http_storage for existing code | 
 | idstorage.prx | 0x01B44 | See src/kd/idstorage for existing code |
 | libparse_http.prx | 0x00760 | See https://github.com/uofw/uofw/pull/125
 | lowio.prx | 0x0B1A0 | Some work exists here: https://github.com/John-K/uofw/tree/lowio
 | memlmd_*g.prx | 0x01F00 | See src/kd/memlmd for existing code
-| mlnbridge_msapp.prx | 0x00524 | See src/kd/mlnbridge_msapp branch for existing code
+| mesg_led_*g.prx | 0x08028 | See src/kd/mesg_led for existing code
+| mlnbridge_msapp.prx | 0x00524 | See src/kd/mlnbridge_msapp for existing code
+| np_core.prx | 0x00A28 | See src/kd/np_core for existing code
+| np_inst.prx | 0x00660 | See src/kd/np_inst for existing code
 | openpsid.prx | 0x03518 | See src/kd/openpsid for existing code
 | power_*g.prx | 0x05EE8 | Complete but needed some fixes, see https://github.com/uofw/uofw/pull/82
 | psheet.prx | 0x023C4 | See src/kd/psheet for existing code
-| rtc.prx | 0x03C6C | See src/kd/rtc for existing code |
+| rtc.prx | 0x03C6C | See src/kd/rtc for existing code
+| threadman.prx | 0x18688 | See src/kd/threadman for existing code
+| usbacc.prx | 0x008A4 | See src/kd/usbacc for existing code
 
 ### Important orphan modules (subjectively from the most important to the least important)
 
-* 0x00018688 threadman.prx
+* 0x00018688 threadman.prx (almost empty code existing in src/kd/threadman)
 * 0x0000AE34 lfatfs.prx
 * 0x00003CAC ata.prx
 * 0x0000E420 umdman.prx
@@ -121,7 +128,6 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x000078D0 mpeg.prx
 * 0x00007D24 np9660.prx
 * 0x00007EC4 libasfparser.prx
-* 0x00008028 mesg_led_*g.prx
 * 0x0000832C usbcam.prx
 * 0x0000879C utility.prx
 * 0x00008A1C pspnet_upnp.prx
