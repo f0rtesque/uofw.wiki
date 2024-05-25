@@ -5,60 +5,50 @@ The boot order list of these modules can be found [here](https://github.com/uofw
 
 Size is calculated using approximatively the last instruction address which isn't an import.
 
-### Confirmed working modules
+### Complete modules
 
-* 0x000044C8 syscon.prx
-* 0x00001B98 init.prx
-* 0x000017D8 chnnlsv.prx
-* 0x00000FA4 mediaman.prx
-* 0x00000B24 led.prx
-* 0x000006D0 clockgen.prx
-* 0x00000074 wlanfirm_*g.prx - not tested on PSP-1000
+| Module | Size | Status | Test date | Test result |
+| ------ | ---- | ------ | --------- | ----------- |
+| syscon.prx | 0x044C8 | Clean code, missing docs | ? | Working? (TBC) |
+| init.prx | 0x01B98 | Clean code, missing some docs | ? | Working? (TBC) |
+| chnnlsv.prx | 0x017D8 | Overall clean code, missing some docs | ? | Working? (TBC) |
+| mediaman.prx | 0x00FA4 | Clean code, missing docs | ? | Working? (TBC) |
+| led.prx | 0x00B42 | Clean code, missing docs | ? | Working? (TBC) |
+| clockgen.prx | 0x006D0 | Clean code, missing some docs | ? | Working? (TBC) |
+| wlanfirm_*g.prx | 0x00074 | Basic but improvable code, missing some docs | ? | Working? (TBC)
+| me_wrapper.prx | 0x02268 | Clean code, missing docs | ? | Working? (TBC) |
+| codec_*g.prx | 0x00C30 | Overall clean code, lacks documentation | ? | Working? (TBC) |
+| loadexec_*g.prx | 0x033FC | Overall clean code, lacks documentation | ? | Working? (TBC) |
+| systimer.prx | 0x0095C | Overall clean code, lacks documentation | ? | Working? (TBC) |
+| ge.prx | 0x05CC8 | Clean code, good docs | ? | Working? (TBC) |
+| ctrl.prx | 0x021A8 | Clean code, good docs | ? | Working except Dualshock 3 input? (TBC) |
+| libatrac3plus.prx | 0x03BA4 | Overall clean code, lacks docs | ? | Not working (no at3+ sound produced)? (TBC) |
+| usersystemlib.prx | 0x0091C | Overall clean code, lacks docs | ? | Randomly crashing when using the web browser? (TBC) |
+| exceptionman.prx | 0x00C1C | Overall clean code, lacks docs | ? | VSH seems to work, but crashes when running game (TBC) |
+| iofilemgr.prx | 0x05DC4 | Overall clean code, lacks some docs | ? | Display freezes at some point? (TBC) |
+| sysmem.prx | 0x11E78 | Overall clean code, lacks docs | ? | Untested, not loadable? (TBC) |
+| modulemgr.prx | 0x08768 | Clean code, lacks some docs | ? | Crashes at boot? (TBC) |
+| loadcore.prx | 0x07720 | Clean code, lacks some docs | ? | Crashes at boot? (TBC) |
+| interruptman.prx | 0x032B0 | Overall clean code, lacks some docs | ? | Not working? (TBC) |
+| audio.prx | 0x02DDC | Overall clean code, lacks some docs | 2024-05-25 | VSH sound output working, input untested |
+| libaac.prx | 0x01464 | Overall clean code, lacks docs | ? | Not runnable? (TBC) |
+| mcctrl.prx | 0x0112C | Cannot be compiled, dirty stuff, no docs | ? | ? |
 
-### Running modules with no issues detected, as far as the modules were tested
+### Modules with some existing unfinished code
 
-* 0x00002268 me_wrapper.prx
-* 0x00000C30 codec_*g.prx
-* 0x000033FC loadexec_*g.prx
-* 0x0000095C systimer.prx - works on PSP-100X
-* 0x00005CC8 ge.prx
-
-### Running modules with issues
-
-* 0x000021A8 ctrl.prx - Dualshock 3 Input not being read -> This needs to be tested again since fixes have been made
-* 0x00003BA4 libatrac3plus.prx - no boot sound, some games run without background music
-* 0x0000091C usersystemlib.prx - randomly crashing when using the web browser.
-
-### Modules with a very limited usage
-
-* 0x00000C1C exceptionman.prx - VSH seems to work, crashes when running game (module does not even load — maybe an issue before reboot)
-* 0x00005DC4 iofilemgr.prx - boots, then stays at the VSH "wave background" with no menus displayed
-
-### Modules not working at all (crashing during boot or entirely unfunctional)
-
-* 0x00011E78 sysmem.prx - not working with the installer (maybe due to relocations)
-* 0x00008768 modulemgr - crashes at boot
-* 0x00007720 loadcore.prx - crashes at boot
-* 0x000032B0 interruptman.prx
-* 0x00002DDC audio.prx - freezes as soon as a sound is played
-* 0x00001464 libaac.prx - cannot be started because the module needs to be encrypted
-* 0x0000112C mcctrl.prx - does not compile, uOFW's linking system needs to be applied
-
-### Modules being worked on
-* 0x00005EE8 power_*g.prx
-* 0x0000B1A0 lowio.prx
-
-### Important stalled modules (feel free to continue them)
-* 0x00001C84 dmacman.prx - see dmacman branch for existing code
-* 0x00001B44 idstorage.prx - see idstorage branch for existing code
-* 0x00003C6C rtc.prx - see rtc branch for existing code
-
-### Stalled modules (feel free to continue them)
-
-* 0x00003518 openpsid.prx - some code already exists, look at src/openpsid
-* 0x000023C4 psheet.prx - see psheet branch for existing code
-* 0x00001F00 memlmd_*g.prx - see memlmd branch for existing code
-* 0x00000524 mlnbridge_msapp.prx - see mlnbridge_msapp branch for existing code
+| Module | Size | Status |
+| ------ | ---- | ------ |
+| power_*g.prx | 0x05EE8 | Complete but needed some fixes, see https://github.com/uofw/uofw/pull/82
+| lowio.prx | 0x0B1A0 | Some work exists here: https://github.com/John-K/uofw/tree/lowio
+| dmacman.prx | 0x01C84 | See src/kd/dmacman for existing code |
+| idstorage.prx | 0x01B44 | See src/kd/idstorage for existing code |
+| rtc.prx | 0x03C6C | See src/kd/rtc for existing code |
+| openpsid.prx | 0x03518 | See src/kd/openpsid for existing code
+| psheet.prx | 0x023C4 | See src/kd/psheet for existing code
+| memlmd_*g.prx | 0x01F00 | See src/kd/memlmd for existing code
+| mlnbridge_msapp.prx | 0x00524 | See src/kd/mlnbridge_msapp branch for existing code
+| libparse_http.prx | 0x00760 | See https://github.com/uofw/uofw/pull/125
+| chkreg.prx | 0x00808 | See https://github.com/uofw/uofw/pull/91
 
 ### Important orphan modules (subjectively from the most important to the least important)
 
@@ -71,8 +61,6 @@ Size is calculated using approximatively the last instruction address which isn'
 
 ### Orphan modules (smallest to biggest, pick the one you like and start reversing!)
 
-* 0x00000760 libparse_http.prx
-* 0x00000808 chkreg.prx
 * 0x000008A4 usbacc.prx
 * 0x00000B1C audiocodec_260.prx
 * 0x00000D70 pspnet_adhoc_discover.prx
