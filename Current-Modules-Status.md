@@ -38,6 +38,7 @@ Size is calculated using approximatively the last instruction address which isn'
 
 | Module | Size | Status |
 | ------ | ---- | ------ |
+| amctrl.prx | 0x01ADC | WIP by Linblow (offline for now) |
 | avcodec.prx | 0x042D8 | See src/kd/avcodec for existing code |
 | chkreg.prx | 0x00808 | See https://github.com/uofw/uofw/pull/91
 | dmacman.prx | 0x01C84 | See src/kd/dmacman for existing code |
@@ -46,13 +47,13 @@ Size is calculated using approximatively the last instruction address which isn'
 | libparse_http.prx | 0x00760 | See https://github.com/uofw/uofw/pull/125
 | lowio.prx | 0x0B1A0 | Some work exists here: https://github.com/John-K/uofw/tree/lowio
 | memlmd_*g.prx | 0x01F00 | See src/kd/memlmd for existing code
-| mesg_led_*g.prx | 0x08028 | See src/kd/mesg_led for existing code
+| mesg_led_*g.prx | 0x08028 | See src/kd/mesg_led for existing code. WIP by Linblow
 | mlnbridge_msapp.prx | 0x00524 | See src/kd/mlnbridge_msapp for existing code
 | np_core.prx | 0x00A28 | See src/kd/np_core for existing code
 | np_inst.prx | 0x00660 | See src/kd/np_inst for existing code
 | openpsid.prx | 0x03518 | See src/kd/openpsid for existing code
 | power_*g.prx | 0x05EE8 | Complete but needed some fixes, see https://github.com/uofw/uofw/pull/82
-| psheet.prx | 0x023C4 | See src/kd/psheet for existing code
+| psheet.prx | 0x023C4 | See src/kd/psheet for existing code. WIP by Linblow
 | rtc.prx | 0x03C6C | See src/kd/rtc for existing code
 | threadman.prx | 0x18688 | See src/kd/threadman for existing code
 | usbacc.prx | 0x008A4 | See src/kd/usbacc for existing code
@@ -82,7 +83,6 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00001598 usbmic.prx
 * 0x0000162C iofilemgr_dnas.prx
 * 0x000017BC usbstorboot.prx
-* 0x00001ADC amctrl.prx
 * 0x00001F28 pspnet_adhoc_transfer_int.prx
 * 0x00001F7C usbstor.prx
 * 0x000022FC sircs.prx
