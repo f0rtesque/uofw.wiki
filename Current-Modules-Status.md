@@ -9,46 +9,46 @@ Size is calculated using approximatively the last instruction address which isn'
 
 | Module | Size | Status | Test date | Test result |
 | ------ | ---- | ------ | --------- | ----------- |
-| syscon.prx | 0x044C8 | Clean code, missing docs | ? | Working? (TBC) |
-| init.prx | 0x01B98 | Clean code, missing some docs | ? | Working? (TBC) |
-| chnnlsv.prx | 0x017D8 | Overall clean code, missing some docs | ? | Working? (TBC) |
-| mediaman.prx | 0x00FA4 | Clean code, missing docs | ? | Working? (TBC) |
-| led.prx | 0x00B42 | Clean code, missing docs | ? | Working? (TBC) |
-| clockgen.prx | 0x006D0 | Clean code, missing some docs | ? | Working? (TBC) |
-| wlanfirm_*g.prx | 0x00074 | Basic but improvable code, missing some docs | ? | Working? (TBC)
-| me_wrapper.prx | 0x02268 | Clean code, missing docs | ? | Working? (TBC) |
-| codec_*g.prx | 0x00C30 | Overall clean code, lacks documentation | ? | Working? (TBC) |
-| loadexec_*g.prx | 0x033FC | Overall clean code, lacks documentation | ? | Working? (TBC) |
-| systimer.prx | 0x0095C | Overall clean code, lacks documentation | ? | Working? (TBC) |
-| ge.prx | 0x05CC8 | Clean code, good docs | ? | Working? (TBC) |
-| ctrl.prx | 0x021A8 | Clean code, good docs | ? | Working except Dualshock 3 input? (TBC) |
-| libatrac3plus.prx | 0x03BA4 | Overall clean code, lacks docs | ? | Not working (no at3+ sound produced)? (TBC) |
-| usersystemlib.prx | 0x0091C | Overall clean code, lacks docs | ? | Randomly crashing when using the web browser? (TBC) |
-| exceptionman.prx | 0x00C1C | Overall clean code, lacks docs | ? | VSH seems to work, but crashes when running game (TBC) |
-| iofilemgr.prx | 0x05DC4 | Overall clean code, lacks some docs | ? | Display freezes at some point? (TBC) |
-| sysmem.prx | 0x11E78 | Overall clean code, lacks docs | ? | Untested, not loadable? (TBC) |
-| modulemgr.prx | 0x08768 | Clean code, lacks some docs | ? | Crashes at boot? (TBC) |
-| loadcore.prx | 0x07720 | Clean code, lacks some docs | ? | Crashes at boot? (TBC) |
-| interruptman.prx | 0x032B0 | Overall clean code, lacks some docs | ? | Not working? (TBC) |
 | audio.prx | 0x02DDC | Overall clean code, lacks some docs | 2024-05-25 | VSH sound output working, input untested |
+| chnnlsv.prx | 0x017D8 | Overall clean code, missing some docs | ? | Working? (TBC) |
+| clockgen.prx | 0x006D0 | Clean code, missing some docs | ? | Working? (TBC) |
+| codec_*g.prx | 0x00C30 | Overall clean code, lacks documentation | ? | Working? (TBC) |
+| ctrl.prx | 0x021A8 | Clean code, good docs | ? | Working except Dualshock 3 input? (TBC) |
+| exceptionman.prx | 0x00C1C | Overall clean code, lacks docs | ? | VSH seems to work, but crashes when running game (TBC) |
+| ge.prx | 0x05CC8 | Clean code, good docs | ? | Working? (TBC) |
+| init.prx | 0x01B98 | Clean code, missing some docs | ? | Working? (TBC) |
+| interruptman.prx | 0x032B0 | Overall clean code, lacks some docs | ? | Not working? (TBC) |
+| iofilemgr.prx | 0x05DC4 | Overall clean code, lacks some docs | ? | Display freezes at some point? (TBC) |
+| led.prx | 0x00B42 | Clean code, missing docs | ? | Working? (TBC) |
 | libaac.prx | 0x01464 | Overall clean code, lacks docs | ? | Not runnable? (TBC) |
+| libatrac3plus.prx | 0x03BA4 | Overall clean code, lacks docs | ? | Not working (no at3+ sound produced)? (TBC) |
+| loadcore.prx | 0x07720 | Clean code, lacks some docs | ? | Crashes at boot? (TBC) |
+| loadexec_*g.prx | 0x033FC | Overall clean code, lacks documentation | ? | Working? (TBC) |
 | mcctrl.prx | 0x0112C | Cannot be compiled, dirty stuff, no docs | ? | ? |
+| mediaman.prx | 0x00FA4 | Clean code, missing docs | ? | Working? (TBC) |
+| me_wrapper.prx | 0x02268 | Clean code, missing docs | ? | Working? (TBC) |
+| modulemgr.prx | 0x08768 | Clean code, lacks some docs | ? | Crashes at boot? (TBC) |
+| syscon.prx | 0x044C8 | Clean code, missing docs | ? | Working? (TBC) |
+| sysmem.prx | 0x11E78 | Overall clean code, lacks docs | ? | Untested, not loadable? (TBC) |
+| systimer.prx | 0x0095C | Overall clean code, lacks documentation | ? | Working? (TBC) |
+| usersystemlib.prx | 0x0091C | Overall clean code, lacks docs | ? | Randomly crashing when using the web browser? (TBC) |
+| wlanfirm_*g.prx | 0x00074 | Basic but improvable code, missing some docs | ? | Working? (TBC)
 
 ### Modules with some existing unfinished code
 
 | Module | Size | Status |
 | ------ | ---- | ------ |
-| power_*g.prx | 0x05EE8 | Complete but needed some fixes, see https://github.com/uofw/uofw/pull/82
-| lowio.prx | 0x0B1A0 | Some work exists here: https://github.com/John-K/uofw/tree/lowio
+| chkreg.prx | 0x00808 | See https://github.com/uofw/uofw/pull/91
 | dmacman.prx | 0x01C84 | See src/kd/dmacman for existing code |
 | idstorage.prx | 0x01B44 | See src/kd/idstorage for existing code |
-| rtc.prx | 0x03C6C | See src/kd/rtc for existing code |
-| openpsid.prx | 0x03518 | See src/kd/openpsid for existing code
-| psheet.prx | 0x023C4 | See src/kd/psheet for existing code
+| libparse_http.prx | 0x00760 | See https://github.com/uofw/uofw/pull/125
+| lowio.prx | 0x0B1A0 | Some work exists here: https://github.com/John-K/uofw/tree/lowio
 | memlmd_*g.prx | 0x01F00 | See src/kd/memlmd for existing code
 | mlnbridge_msapp.prx | 0x00524 | See src/kd/mlnbridge_msapp branch for existing code
-| libparse_http.prx | 0x00760 | See https://github.com/uofw/uofw/pull/125
-| chkreg.prx | 0x00808 | See https://github.com/uofw/uofw/pull/91
+| openpsid.prx | 0x03518 | See src/kd/openpsid for existing code
+| power_*g.prx | 0x05EE8 | Complete but needed some fixes, see https://github.com/uofw/uofw/pull/82
+| psheet.prx | 0x023C4 | See src/kd/psheet for existing code
+| rtc.prx | 0x03C6C | See src/kd/rtc for existing code |
 
 ### Important orphan modules (subjectively from the most important to the least important)
 
