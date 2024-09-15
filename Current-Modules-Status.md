@@ -19,6 +19,7 @@ Size is calculated using approximatively the last instruction address which isn'
 | init.prx | 0x01B98 | Clean code, missing some docs | ? | Working? (TBC) |
 | interruptman.prx | 0x032B0 | Overall clean code, lacks some docs | ? | Not working? (TBC) |
 | iofilemgr.prx | 0x05DC4 | Overall clean code, lacks some docs | ? | Display freezes at some point? (TBC) |
+| isofs.prx | 0x0684C | Some functions could be improved, lacks some docs | 2024-08-28 | Works in few tested games but not all, see [details](https://github.com/uofw/uofw/pull/129) |
 | led.prx | 0x00B42 | Clean code, missing docs | ? | Working? (TBC) |
 | libaac.prx | 0x01464 | Overall clean code, lacks docs | ? | Not runnable? (TBC) |
 | libatrac3plus.prx | 0x03BA4 | Overall clean code, lacks docs | ? | Not working (no at3+ sound produced)? (TBC) |
@@ -65,7 +66,6 @@ Size is calculated using approximatively the last instruction address which isn'
 * 0x00003CAC ata.prx
 * 0x0000E420 umdman.prx
 * 0x000071A8 umd9660.prx
-* 0x0000684C isofs.prx
 
 ### Orphan modules (smallest to biggest, pick the one you like and start reversing!)
 
