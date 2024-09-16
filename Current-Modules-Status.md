@@ -22,7 +22,7 @@ Size is calculated using approximatively the last instruction address which isn'
 | isofs.prx | 0x0684C | Some functions could be improved, lacks some docs | 2024-08-28 | Works in few tested games but not all, see [details](https://github.com/uofw/uofw/pull/129) |
 | led.prx | 0x00B42 | Clean code, missing docs | ? | Working? (TBC) |
 | libaac.prx | 0x01464 | Overall clean code, lacks docs | ? | Not runnable? (TBC) |
-| libatrac3plus.prx | 0x03BA4 | Overall clean code, lacks docs | ? | Not working (no at3+ sound produced)? (TBC) |
+| libatrac3plus.prx | 0x03BA4 | Overall clean code, lacks docs | 2024-09-15 | Working |
 | loadcore.prx | 0x07720 | Clean code, lacks some docs | ? | Crashes at boot? (TBC) |
 | loadexec_*g.prx | 0x033FC | Overall clean code, lacks documentation | ? | Working? (TBC) |
 | mcctrl.prx | 0x0112C | Cannot be compiled, dirty stuff, no docs | ? | ? |
