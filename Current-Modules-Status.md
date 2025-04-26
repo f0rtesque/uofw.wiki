@@ -14,7 +14,7 @@ Size is calculated using approximatively the last instruction address which isn'
 | chnnlsv.prx | 0x017D8 | Overall clean code, missing some docs | ? | Working? (TBC) |
 | clockgen.prx | 0x006D0 | Clean code, missing some docs | ? | Working? (TBC) |
 | codec_*g.prx | 0x00C30 | Overall clean code, lacks documentation | ? | Working? (TBC) |
-| ctrl.prx | 0x021A8 | Clean code, good docs | ? | Working except Dualshock 3 input? (TBC) |
+| ctrl.prx | 0x021A8 | Clean code, good docs | 2011 | Working except for Dualshock 3 input (PSP Go) |
 | exceptionman.prx | 0x00C1C | Overall clean code, lacks docs | ? | VSH seems to work, but crashes when running game (TBC) |
 | ge.prx | 0x05CC8 | Clean code, good docs | ? | Working? (TBC) |
 | init.prx | 0x01B98 | Clean code, missing some docs | ? | Working? (TBC) |
