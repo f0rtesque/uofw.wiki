@@ -10,6 +10,7 @@ Size is calculated using approximatively the last instruction address which isn'
 | Module | Size | Status | Test date | Test result |
 | ------ | ---- | ------ | --------- | ----------- |
 | audio.prx | 0x02DDC | Overall clean code, lacks some docs | 2024-05-25 | VSH sound output working, input untested |
+| chkreg.prx | 0x00808 | Clean code, good docs | 2021-03-28 | Working |
 | chnnlsv.prx | 0x017D8 | Overall clean code, missing some docs | ? | Working? (TBC) |
 | clockgen.prx | 0x006D0 | Clean code, missing some docs | ? | Working? (TBC) |
 | codec_*g.prx | 0x00C30 | Overall clean code, lacks documentation | ? | Working? (TBC) |
@@ -41,7 +42,6 @@ Size is calculated using approximatively the last instruction address which isn'
 | ------ | ---- | ------ |
 | amctrl.prx | 0x01ADC | WIP by Linblow (offline for now) |
 | avcodec.prx | 0x042D8 | See src/kd/avcodec for existing code |
-| chkreg.prx | 0x00808 | See https://github.com/uofw/uofw/pull/91
 | dmacman.prx | 0x01C84 | See src/kd/dmacman for existing code |
 | http_storage.prx | 0x0674 | See src/kd/http_storage for existing code | 
 | idstorage.prx | 0x01B44 | See src/kd/idstorage for existing code |
