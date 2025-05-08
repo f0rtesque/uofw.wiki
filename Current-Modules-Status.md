@@ -32,7 +32,7 @@ Size is calculated using approximatively the last instruction address which isn'
 | modulemgr.prx | 0x08768 | Clean code, lacks some docs | ? | Crashes at boot? (TBC) |
 | syscon.prx | 0x044C8 | Clean code, missing docs | ? | Working? (TBC) |
 | sysmem.prx | 0x11E78 | Overall clean code, lacks docs | ? | Untested, not loadable? (TBC) |
-| systimer.prx | 0x0095C | Overall clean code, lacks documentation | ? | Working? (TBC) |
+| systimer.prx | 0x0095C | Overall clean code, lacks documentation | 2024-09-22 | Working |
 | usersystemlib.prx | 0x0091C | Overall clean code, lacks docs | ? | Randomly crashing when using the web browser? (TBC) |
 | wlanfirm_*g.prx | 0x00074 | Basic but improvable code, missing some docs | ? | Working? (TBC)
 
